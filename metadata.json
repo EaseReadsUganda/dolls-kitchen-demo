@@ -1,0 +1,6 @@
+{
+  "name": "Doll's Kitchen — Traditional Tswana Restaurant & Catering, Gaborone",
+  "description": "Ka Doll's Kitchen — Traditional Tswana restaurant and catering in G-West, by KFC, Gaborone, Botswana. Owned by Dolly Disele. Authentic taste, traditional soul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
